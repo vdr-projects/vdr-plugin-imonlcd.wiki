@@ -2,8 +2,7 @@
 
 imonlcd is a plugin for the Video Disc Recorder and shows information about the current state of VDR on iMON LCD.
 
-!http://projects.vdr-developer.org/attachments/103/sample.png!
-
+![g1](https://user-images.githubusercontent.com/4208120/174639805-9fff5c9d-8b30-49e8-9735-edf75070999e.png)
 
 # Install LIRC kernel module lirc_imon:
 
@@ -44,7 +43,8 @@ That step is outside the scope of these instructions, so I'll just skip that and
 
 ## Draft of assignment of states to display
 
-!http://projects.vdr-developer.org/attachments/101/imonlcd.png!
+![imonlcd](https://user-images.githubusercontent.com/4208120/174639909-dde92223-4834-41ef-87cf-b56f10944abf.png)
+
 
 # Install vdr-plugin-imonlcd:
 
@@ -131,7 +131,3 @@ On some mainboard the backlight of imon-display goes on after shutdown:
 http://www.spinics.net/lists/linux-usb/msg35958.html
 
 http://www.vdr-portal.de/board18-vdr-hardware/board11-lcds/p922958-imon-lcd-abschalten-nach-shutdown-klappt-nicht/#post922958
-
-## Changelog
-
-{{child_pages}}
